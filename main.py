@@ -1,8 +1,5 @@
-print("Working")
-python main.py
+from gui import PomodoroGUI
 
-python main.py
-cd C:\Users\DHAREESH\pomodoro-timer
-echo print("Working") > main.py
-dir
-main.py
+if __name__ == "__main__":
+    app = PomodoroGUI()
+    app.run()
